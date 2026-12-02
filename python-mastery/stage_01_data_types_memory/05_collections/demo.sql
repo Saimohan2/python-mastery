@@ -1,1 +1,0 @@
-SELECT employee_id, name, department FROM employees WHERE active = 1;
