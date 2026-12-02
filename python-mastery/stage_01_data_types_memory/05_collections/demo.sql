@@ -1,1 +1,1 @@
-select name, email from employees;
+select name, email from employees ;
